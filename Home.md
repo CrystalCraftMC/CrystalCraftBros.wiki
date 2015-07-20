@@ -51,6 +51,6 @@ More information can be found on the [Configuration](https://github.com/nextinfi
 
 # Dependencies
 
-**This plugins requires:**
+**This plugin requires:**
 
 * [WorldEdit 6](http://builds.enginehub.org/job/worldedit)
