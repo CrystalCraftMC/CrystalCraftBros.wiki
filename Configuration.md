@@ -43,7 +43,7 @@ Currently, classes are limited to pre-configured classes included in the plugin.
 
 ## config.yml
 
-```
+```yaml
 # Support for percents is in beta and thus may not work fully (//TODO Ask Ian about this setting)
 usepercents: false
 
