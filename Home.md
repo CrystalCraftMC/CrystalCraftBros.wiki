@@ -16,7 +16,7 @@ Originally based off the classic Nintendo game, **SuperCraftBros** is a class-ba
 
 If you're just getting started using SuperCraftBros, it's easy to have your own server up and running in no time. There's a few different steps of getting your server running that you'll need to follow.
 
-## Arena Setup
+## Arena Configuration
 
 1. Type `/scb setlobbyspawn` to set the global server lobby spawn (if you have not done so already).
 1. Select the entire region you would like to make an arena. with WorldEdit
@@ -30,24 +30,24 @@ If you're just getting started using SuperCraftBros, it's easy to have your own 
 
 1. Teleport into one of your arena lobbies and place a sign.
 1. Format the sign as follows:
-**Line 1:** `[SCB]`
-**Line 2:** `Class`
-**Line 3:** `<class name here>`
+ * **Line 1:** `[SCB]`
+ * **Line 2:** `Class`
+ * **Line 3:** `<class name here>`
 1. Your class sign is now active!
 
-More information can be found on the [Configuration]() page.
+More information can be found on the [Configuration](https://github.com/nextinfinity/SuperCraftBros/wiki/Configuration) page.
 
 # Configuration
 
-[Read more…]()
+[Read more…](https://github.com/nextinfinity/SuperCraftBros/wiki/Configuration)
 
-# Permissions
+# Commands and Permissions
 
-[Read more…]()
+[Read more…](https://github.com/nextinfinity/SuperCraftBros/wiki/Commands-and-Permissions)
 
 # Changelog
 
-[Read more…]()
+[Read more…](https://github.com/nextinfinity/SuperCraftBros/wiki/Changelog)
 
 # Dependencies
 
