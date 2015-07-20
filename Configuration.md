@@ -47,7 +47,8 @@ Currently, classes are limited to pre-configured classes included in the plugin.
 # Support for percents is in beta and thus may not work fully (//TODO Ask Ian about this setting)
 usepercents: false
 
-# This setting deals with the amount of time in seconds before a lobby will start when it meets the
-# player requirements for a game. By default, it is 60 seconds but you can change it as you please.
+# This setting deals with the amount of time in seconds before a lobby will
+# start when it meets the player requirements for a game. By default, it is
+# 60 seconds but you can change it as you please.
 countdown: 60
 ```
