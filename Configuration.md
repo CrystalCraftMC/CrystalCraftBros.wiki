@@ -22,9 +22,9 @@ In addition to creating an arena, you can also change the number of players requ
 
 1. Teleport into one of your arena lobbies and place a sign.
 1. Format the sign as follows:
-**Line 1:** `[SCB]`
-**Line 2:** `Class`
-**Line 3:** `<class name here>`
+ * **Line 1:** `[SCB]`
+ * **Line 2:** `Class`
+ * **Line 3:** `<class name here>`
 1. Your class sign is now active!
 
 Currently, classes are limited to pre-configured classes included in the plugin. Eventually, support will be added for player-defined classes.
