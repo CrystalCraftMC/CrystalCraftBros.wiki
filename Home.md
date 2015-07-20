@@ -53,4 +53,5 @@ More information can be found on the [Configuration](https://github.com/nextinfi
 
 **This plugin requires:**
 
+* [Spigot 1.8.7](https://hub.spigotmc.org/jenkins/job/BuildTools/)
 * [WorldEdit 6](http://builds.enginehub.org/job/worldedit)
