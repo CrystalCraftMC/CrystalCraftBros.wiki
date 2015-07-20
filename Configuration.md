@@ -1,6 +1,10 @@
+# Configuration
+
 Although it may seem complicated at first, this plugin makes configuration painless and straightforward. Provided you have arenas available to work with, you can have this plugin fully configured and functioning in half an hour or less.
 
-# Arena Configuration
+***
+
+## Arena Configuration
 
 1. Type `/scb setlobbyspawn` to set the global server lobby spawn (if you have not done so already).
 1. Select the entire region you would like to make an arena. with WorldEdit
@@ -10,7 +14,11 @@ Although it may seem complicated at first, this plugin makes configuration painl
 1. Type `/scb enable <arena #>` to enable an arena.
 1. You can now type `/scb join <arena #>` to join an arena!
 
-# Class Configuration
+In addition to creating an arena, you can also change the number of players required and the maximum number of players for a map by using `/scb <setmin|setmax> <arena #> <number of players>`.
+
+***
+
+## Class Configuration
 
 1. Teleport into one of your arena lobbies and place a sign.
 1. Format the sign as follows:
@@ -31,7 +39,9 @@ Currently, classes are limited to pre-configured classes included in the plugin.
 * Wither
 * Zombie
 
-# config.yml
+***
+
+## config.yml
 
 ```
 # Support for percents is in beta and thus may not work fully (//TODO Ask Ian about this setting)
