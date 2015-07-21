@@ -44,7 +44,11 @@ Currently, classes are limited to pre-configured classes included in the plugin.
 ## config.yml
 
 ```yaml
-# Support for percents is in beta and thus may not work fully (//TODO Ask Ian about this setting)
+# Just like the original Super Smash Bros., this setting will change the
+# gameplay of the plugin to try to use "percentage points" instead of
+# player health. The plugin will automatically try and increase the
+# knockback of hits done to players who have higher "points". Note, this
+# feature is in beta and thus may not work fully, use at your own risk!
 usepercents: false
 
 # This setting deals with the amount of time in seconds before a lobby will
