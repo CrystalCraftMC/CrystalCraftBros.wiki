@@ -1,4 +1,4 @@
-`classes:
+classes:
   1:
     name: Blaze
     items:
@@ -261,4 +261,4 @@
       id: 301
       color: 50,50,50
     effects:
-      1: JUMP,4`
+      1: JUMP,4
