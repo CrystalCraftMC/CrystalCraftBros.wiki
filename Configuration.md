@@ -49,7 +49,7 @@ Currently, classes are limited to pre-configured classes included in the plugin.
 # player health. The plugin will automatically try and increase the
 # knockback of hits done to players who have higher "points". Note, this
 # feature is in beta and thus may not work fully, use at your own risk!
-usepercents: false
+use-percents: false
 
 # This setting deals with the amount of time in seconds before a lobby will
 # start when it meets the player requirements for a game. By default, it is
