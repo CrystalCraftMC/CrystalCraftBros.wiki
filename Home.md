@@ -35,19 +35,19 @@ If you're just getting started using SuperCraftBros, it's easy to have your own 
  * **Line 3:** `<class name here>`
 1. Your class sign is now active!
 
-More information can be found on the [Configuration](https://github.com/nextinfinity/SuperCraftBros/wiki/Configuration) page.
+More information can be found on the [Configuration](https://github.com/jflory7/SuperCraftBros/wiki/Configuration) page.
 
 # Configuration
 
-[Read more…](https://github.com/nextinfinity/SuperCraftBros/wiki/Configuration)
+[Read more…](https://github.com/jflory7/SuperCraftBros/wiki/Configuration)
 
 # Commands and Permissions
 
-[Read more…](https://github.com/nextinfinity/SuperCraftBros/wiki/Commands-and-Permissions)
+[Read more…](https://github.com/jflory7/SuperCraftBros/wiki/Commands-and-Permissions)
 
 # Changelog
 
-[Read more…](https://github.com/nextinfinity/SuperCraftBros/wiki/Changelog)
+[Read more…](https://github.com/jflory7/SuperCraftBros/wiki/Changelog)
 
 # Dependencies
 
