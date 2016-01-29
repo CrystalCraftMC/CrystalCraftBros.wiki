@@ -41,4 +41,4 @@
 * **`scb.class.*`**
  * Makes all classes available for use.
 * **`scb.class.<class name>`**
- * Gives permission for a specific class (see [Configuration](https://github.com/nextinfinity/SuperCraftBros/wiki/Configuration) for classes).
+ * Gives permission for a specific class (see [Configuration](https://github.com/jflory7/SuperCraftBros/wiki/Configuration) for classes).
